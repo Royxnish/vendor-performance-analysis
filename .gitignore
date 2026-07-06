@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database
+*.db
+
+# Logs
+logs/
+*.log
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+__MACOSX/
+
+# Virtual Environment
+venv/
+.env
